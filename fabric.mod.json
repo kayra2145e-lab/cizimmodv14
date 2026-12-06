@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "cizim",
+  "version": "${version}",
+  "name": "Cizim",
+  "description": "Cizdigin her sey gercek olur. /ciz ile cizim ekranini ac.",
+  "authors": ["Sen"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.cizim.CizMod"],
+    "client": ["com.cizim.CizClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
